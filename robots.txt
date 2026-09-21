@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yzafsrg.cn/sitemap.xml

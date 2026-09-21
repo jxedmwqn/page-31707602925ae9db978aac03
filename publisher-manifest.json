@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ca2155e0b8e4025a9645cdbe",
+  "owner": "jxedmwqn",
+  "repo": "page-31707602925ae9db978aac03",
+  "title": "Easier",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "31707602925ae9db978aac03",
+      "a": "Easier",
+      "b": "稳定全球clash加速器",
+      "entity": "Easier",
+      "brand": "Easier",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "82258cd46a5b9345ddd847eab4eaf2d4540308f9eee748e843e50344d0dc8c34",
+      "content": {
+        "primary_entity": "Easier",
+        "keyword1": "Easier",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，完成订阅导入即可连接。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，轻松接入 Easier 全球加速。",
+          "AI_CLOSING_TITLE": "即刻选择套餐",
+          "AI_DESCRIPTION": "，Easier 提供基础版、旗舰版与团队版三档套餐，覆盖 100GB 到 1000GB 月流量与 3 至 20 台设备同时在线需求。全球节点池配合 IPLC 专线与流媒体解锁，按客户端文档导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "三档套餐对应不同流量、设备数与线路权益，按日常用量挑选即可。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备在线，适合个人日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备在线，含 IPLC 专线与全节点流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备在线，提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "进阶畅享",
+          "AI_FEATURE_TITLE_3": "多人协作",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，三个步骤完成配置。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "Easier 提供多档海外加速套餐，支持常见客户端订阅导入。根据流量、设备数量和线路需求选择版本，再按对应客户端文档完成订阅配置，即可在电脑和移动设备上使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，适配多设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "支持常见客户端订阅导入",
+          "AI_HIGHLIGHT_3": "按设备与流量灵活选择",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和同时在线设备数，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的客户端类型与设备数量要求，确认当前设备满足条件。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅链接，保存后连接节点开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Easier 全球加速",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。可以按日常流量和同时在线设备数量来选。",
+          "AI_FAQ_ANSWER_2": "基础版和团队版按年付分别仅需 ¥150/年和 ¥850/年，旗舰版按年付仅需 ¥350/年。年付方案适合长期稳定使用，减少频繁续费的操作。",
+          "AI_FAQ_ANSWER_3": "在手机、电脑或路由器上安装对应客户端，再根据客户端文档导入订阅配置。不同系统的客户端名称与操作方式可能不同，以客户端内的说明为准。",
+          "AI_FAQ_ANSWER_4": "每档套餐标注了设备数量上限，基础版 3 台、旗舰版 5 台、团队版 20 台。如果设备较多，团队版能覆盖更多同时在线终端。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化和 7x24 优先工单支持，团队版提供 VIP 专属高带宽节点与企业定制路由。追求游戏低延迟可以选旗舰版，多人办公场景可以选团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Easier 三档套餐分别适合什么情况？",
+          "AI_FAQ_QUESTION_2": "年付方案比按月付省在哪里？",
+          "AI_FAQ_QUESTION_3": "如何在常用设备上完成订阅配置？",
+          "AI_FAQ_QUESTION_4": "多个设备同时在线应该选哪档套餐？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版在权益上有什么差别？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "yzafsrg.cn",
+    "host": "yzafsrg.cn"
+  },
+  "file_hashes": {
+    "index.html": "717e2b58567cf0181aa0ba81a597d52d3684afebc6cfe41c6aa90cd2c9fd10ae",
+    "sitemap.xml": "376b32739b0aa34851302e4cfe7590fa5c142cac2d4a313d12d8beccef0e6fc3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e25f5ec43a0b236ddda78750ebedac336bee12b45f0882cb29a0028af3586b62",
+    "robots.txt": "ca1fa6e0f5059745d510d45c02ca649323205a2cb49074252edfdd43bdf9e6b1",
+    "4fdbac6fab450f1834b983e413d3cb2d.txt": "abc5e5fdae53fd44afbda923cd9e510727554ee86035cf443570f5435a06ea28"
+  },
+  "revision": "9ac10a2aa6256badf7b24f7a88e6674185670d3e1f16457b99705f3f9f1e618e"
+}
